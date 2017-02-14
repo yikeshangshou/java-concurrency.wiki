@@ -5,12 +5,6 @@
 1. 基础篇：《Java编程思想》（第6-8章，第11-15章） 或 《Java核心技术》（第14章）
 2. 提高篇：《Java并发编程实战》（Java Concurrency in Practice）和 《Effective Java中文版》（第10章）
 
-> 重点：
-> ConcurrentHashMap
-> AtomicInteger/AtomicLong
-> ReentranLock
-> ExecuteService
-
 
 # 并发项目推荐
 1. 基础并发工具：Google Guava（https://github.com/google/guava）
@@ -26,3 +20,11 @@
 2. 在一些基础架构岗位上，并发技术使用较多，主要有：
   - 微服务架构的通讯层（包括I/O、数据序列化处理等）、业务处理层都需要并发技术。
   - 消息中间件的消息调度、消息分级处理等，需要并发技术。
+
+
+# 学习重点：
+1. ConcurrentHashMap
+2. AtomicInteger/AtomicLong
+3. ReentranLock
+4. ExecuteService
+
