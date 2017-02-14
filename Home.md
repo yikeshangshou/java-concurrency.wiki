@@ -22,7 +22,7 @@
   - 消息中间件的消息调度、消息分级处理等，需要并发技术。
 
 
-# 学习重点：
+# 学习重点
 1. ConcurrentHashMap
 2. AtomicInteger/AtomicLong
 3. ReentranLock
