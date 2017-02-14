@@ -7,10 +7,10 @@
 
 
 # 并发项目推荐
-1. 基础并发工具：Google Guava（https://github.com/google/guava）
-2. 并发技术应用：Zookeeper（http://zookeeper.apache.org/）
-3. 并发技术应用：Alibaba Dubbo（http://dubbo.io/）
-4. 延伸应用：Akka（http://akka.io/）
+1. 基础并发工具：Google Guava（ https://github.com/google/guava ）
+2. 并发技术应用：Zookeeper（ http://zookeeper.apache.org/ ）
+3. 并发技术应用：Alibaba Dubbo（ http://dubbo.io/ ）
+4. 延伸应用：Akka（ http://akka.io/ ）
 
 
 # 实战练习
